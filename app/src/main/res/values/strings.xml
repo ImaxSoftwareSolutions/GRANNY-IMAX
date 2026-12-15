@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Granny Max</string>
+    <string name="studio_subtitle">3D Character Studio</string>
+    <string name="tab_poses">Poses</string>
+    <string name="tab_look">Look &amp; Light</string>
+    <string name="tab_meshes">Parts</string>
+    <string name="action_turntable">Turntable</string>
+    <string name="action_reset_camera">Reset Camera</string>
+    <string name="action_info">Asset Info</string>
+    <string name="pose_section_title">Skeletal Poses</string>
+    <string name="expression_section_title">Facial Morph Targets</string>
+    <string name="label_smile">Smile</string>
+    <string name="label_mouth_open">Mouth Open</string>
+    <string name="camera_section_title">Camera Framing</string>
+    <string name="lighting_section_title">Studio Lighting</string>
+    <string name="render_mode_section_title">Shading Mode</string>
+    <string name="dhoti_palette_title">Dhoti Border Accent</string>
+    <string name="meshes_section_title">Character Meshes</string>
+    <string name="meshes_hint">Tap eye icon to toggle visibility in 3D viewport</string>
+    <string name="loading_model">Loading 3D character mesh…</string>
+    <string name="info_sheet_title">GRANNY-MAX Asset Specs</string>
+    <string name="info_sheet_close">Close</string>
+</resources>

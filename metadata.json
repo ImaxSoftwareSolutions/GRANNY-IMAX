@@ -1,0 +1,8 @@
+{
+  "name": "Granny Max",
+  "description": "Interactive 3D character studio and OpenGL ES 3.0 viewer for Granny Max featuring real-time skeletal animation, facial morph targets, lighting presets, and mesh inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
